@@ -20,6 +20,7 @@ function ContactSection({ }) {
                     <h3>Call Our Team</h3>
                     <p>+8801711527601</p>
                     <p>+8801716754600</p>
+                    <p>+8801647629239</p>
                 </div>
                 <div>
                     <div className="contact-icon">
