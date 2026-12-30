@@ -28,6 +28,7 @@ function ContactSection({ }) {
                     </div>
                     <h3>Email Us</h3>
                     <p>emeisltd@gmail.com</p>
+                    <p>info.emeisltd@gmail.com</p>
                 </div>
             </div>
         </div>
